@@ -22,7 +22,9 @@ interface UmmahApiResponse {
 }
 
 // Netlify Cron Syntax: runs every hour
-export const handler = schedule('0 * * * *', async () => {
+// export const handler = schedule('0 * * * *', async () => {
+// Netlify Cron Syntax: runs at Noon (12:00 PM IST)
+export const handler = schedule('30 6 * * *', async () => {
   console.log('📖 Fetching daily Islamic reminder and preparing push...');
 
   try {
