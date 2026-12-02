@@ -834,23 +834,23 @@ export const handler = schedule('* * * * *', async () => {
           switch (prayerKey) {
             case 'fajr':
               minElapsedMinutes = 15;
-              maxElapsedMinutes = 30;
+              maxElapsedMinutes = 16;
               break;
             case 'dhuhr':
               minElapsedMinutes = 60;
-              maxElapsedMinutes = 75;
+              maxElapsedMinutes = 61;
               break;
             case 'asr':
               minElapsedMinutes = 60;
-              maxElapsedMinutes = 75;
+              maxElapsedMinutes = 61;
               break;
             case 'maghrib':
               minElapsedMinutes = 5;
-              maxElapsedMinutes = 15;
+              maxElapsedMinutes = 6;
               break;
             case 'isha':
               minElapsedMinutes = 60;
-              maxElapsedMinutes = 75;
+              maxElapsedMinutes = 61;
               break;
           }
 
